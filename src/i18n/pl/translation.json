@@ -68,10 +68,12 @@
           "p1": "Trenuję boks od 8 lat, od 3 lat prowadzę zajęcia. Charakteryzuje mnie dbałość o szczegóły techniczne oraz indywidualne podejście do każdego uczestnika zajęć. Swoją wiedzę trenerską czerpię nie tylko z praktyki ćwiczeń i obserwacji innych trenerów, ale także ze studiowania setek godzin materiałów z treningów i walk zawodników z całego świata. Prywatnie zajmuję się cyfryzacją miast, a w wolnych chwilach jeżdżę na motocyklu i tańczę tańce swingowe."
         }
       },
-      "sebastian": {
-        "name": "Sebastian Ryżak",
+      "patrycja": {
+        "name": "Patrycja Ślosarczyk",
         "description": {
-          "p1": "Swoją przygodę ze sztukami walki rozpocząłem w wieku 13 lat. Od tego czasu nieustannie doskonalę swoje umiejętności. Jako zawodnik zdobywałem wielokrotnie medale na zawodach sportowych. Posiadam 1 dan Taekwondo oraz 1 kyu Kickboxingu. Podczas swojej drogi poznałem wspaniały i różnorodny świat sztuk i sportów walki. Obecnie skupiam się na przekazywaniu swojej wiedzy i umiejętności moim podopiecznym na treningach i w czasie wspólnych rozmów."
+          "p1": "Sport to moja pasja i sposób na życie. Od lat pracuję jako nauczycielka wychowania fizycznego i trenerka. Jestem byłą zawodniczka boksu, medalistką Mistrzostw Polski oraz instruktorką i trenerką wielu dyscyplin m.in. boksu, pływania, gimnastyki, narciarstwa.",
+          "p2": "W IRS prowadzę głównie zajęcia z dziećmi - pomagam im rozwijać sprawność, pokonywać bariery, i budować pewność siebie. Pracuję również z kobietami, wspierając je we wzmacnianiu ciała, budowaniu siły i odkrywaniu własnego potencjału.",
+          "p3": "Na treningach stawiam na dobrą atmosferę, pozytywną energię i zaangażowanie. Chcę zarażać pasją do ruchu i pokazywać, że aktywność daje mnóstwo radości i satysfakcji."
         }
       }
     }
@@ -114,6 +116,7 @@
     "header": "Kontakt",
     "address": "Kamienna 12, 31-403 Kraków",
     "phone": "tel: 535 673 205",
+    "secondPhone": "tel: 607 699 943",
     "email": "instytutrozwojusportu@gmail.com",
     "yt": "YouTube",
     "fb": "Facebook"

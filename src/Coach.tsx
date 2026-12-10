@@ -2,10 +2,10 @@ import React from 'react';
 import { Box, Card, CardContent, CardMedia, Grid, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
 import IRS from './assets/IRS.jpg';
-import angelikaGronska from './assets/osoby/IMG_0189.jpeg';
-import sebastianRyzak from './assets/osoby/20260319_165430.jpg';
-import adamWargal from './assets/osoby/IMG_0325.jpeg';
-import wojciechLachowski from './assets/osoby/IMG_0498.jpeg';
+import angelikaGronska from './assets/osoby/angelika-gronska.webp';
+import adamWargal from './assets/osoby/adam-wargal.webp';
+import wojciechLachowski from './assets/osoby/wojciech-lachowski.webp';
+import patrycjaSlosarczyk from './assets/osoby/patrycja-slosarczyk.webp';
 import SectionGrid from './SectionGrid';
 import useRefs from './common/hooks/useRefs';
 
@@ -18,6 +18,14 @@ interface CoachCard {
   md?: 6 | 12;
 }
 
+/**
+ * Sekcja klubu i trenerów. Wyświetla karty z nazwami, zdjęciami i opisami klubu oraz aktualnej kadry IRS.
+ *
+ *   *CELOWA*     - Przedstawić odwiedzającym klub oraz osoby prowadzące treningi.
+ *   *SPRAWCZA*   - Strona główna renderuje sekcję, a nawigacja przewija do niej za pomocą referencji.
+ *   *FORMALNA*   - Karta klubu poprzedza karty trenerów. Na wąskim ekranie wszystkie karty układają się w jednej kolumnie.
+ *   *MATERIALNA* - Korzysta z listy kart, zaimportowanych zdjęć, tłumaczeń i referencji `coachRef`.
+ */
 const Coach: React.FC = () => {
   const { coachRef } = useRefs();
   const { t } = useTranslation();
@@ -54,10 +62,14 @@ const Coach: React.FC = () => {
       descriptionKeys: ['coach.profiles.wojciech.description.p1'],
     },
     {
-      image: sebastianRyzak,
+      image: patrycjaSlosarczyk,
       titleKey: 'coach.coach',
-      nameKey: 'coach.profiles.sebastian.name',
-      descriptionKeys: ['coach.profiles.sebastian.description.p1'],
+      nameKey: 'coach.profiles.patrycja.name',
+      descriptionKeys: [
+        'coach.profiles.patrycja.description.p1',
+        'coach.profiles.patrycja.description.p2',
+        'coach.profiles.patrycja.description.p3',
+      ],
     },
   ];
 

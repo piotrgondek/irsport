@@ -19,6 +19,14 @@ import useAppState from './common/hooks/useAppState';
 import childProtectionPolicy from './assets/polityki-ochrony-dzieci-IRS-Krakow1.pdf';
 import regulamin from './assets/regulamin sali i szatni IRS.pdf';
 
+/**
+ * Stopka strony. Udostępnia dane kontaktowe klubu, media społecznościowe, dokumenty i skróty mobilne.
+ *
+ *   *CELOWA*     - Umożliwić kontakt z IRS, odnalezienie siedziby i dostęp do dokumentów klubu.
+ *   *SPRAWCZA*   - Strona główna renderuje stopkę, a kliknięcia otwierają odnośniki lub panel informacji o danych osobowych.
+ *   *FORMALNA*   - Kontakt zawiera dwa odnośniki telefoniczne. Na wąskim ekranie widoczny jest też pasek skrótów.
+ *   *MATERIALNA* - Odczytuje tłumaczenia, adresy odnośników, dokumenty PDF, szerokość ekranu i referencję stopki.
+ */
 const Footer: React.FC = () => {
   const { footerRef } = useRefs();
   const { t } = useTranslation();
@@ -61,6 +69,9 @@ const Footer: React.FC = () => {
                 <Link href="tel:535673205" target="_blank" rel="noopener">
                   {t('contact.phone')}
                 </Link>
+              </Typography>
+              <Typography variant="body2">
+                <Link href="tel:+48607699943">{t('contact.secondPhone')}</Link>
               </Typography>
               <Typography variant="body2">
                 <Link href="mailto:instytutrozwojusportu@gmail.com" target="_blank" rel="noopener">

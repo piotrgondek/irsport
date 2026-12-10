@@ -42,10 +42,7 @@ export const table: Table = {
     },
   ],
   tu: [
-    {
-      body1: 'combinedKickboxing',
-      overline: '17:00 - 18:00',
-    },
+    null,
     {
       body1: 'fightCross',
       overline: '18:00 - 19:00',
@@ -72,11 +69,7 @@ export const table: Table = {
     },
   ],
   th: [
-    {
-      body1: 'kickboxing',
-      body2: 'combined',
-      overline: '17:00 - 18:00',
-    },
+    null,
     {
       body1: 'tools',
       overline: '18:00 - 19:00',
